@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "packageName": "com.instagram.android",
+      "verifiedOn": "2026-11-14",
+      "fallback": "SURFACES",
+      "surfaces": [
+        {
+          "type": "REELS",
+          "requires": [],
+          "anyOf": [
+            {
+              "id": "clips_viewer_view_pager",
+              "minHeightRatio": 0.6
+            },
+            {
+              "id": "root_clips_layout",
+              "minHeightRatio": 0.6
+            },
+            {
+              "id": "clips_linear_layout_container",
+              "minHeightRatio": 0.6
+            },
+            {
+              "id": "clips_viewer_container",
+              "minHeightRatio": 0.6
+            }
+          ],
+          "excludes": [
+            "direct_inbox_action_bar",
+            "message_thread_container",
+            "direct_thread_container"
+          ]
+        },
+        {
+          "type": "STORIES",
+          "requires": [
+            {
+              "id": "reel_viewer_root",
+              "minHeightRatio": 0.8
+            }
+          ],
+          "excludes": [
+            "clips_viewer_view_pager",
+            "clips_single_media_component"
+          ]
+        }
+      ]
+    },
+    {
+      "packageName": "com.google.android.youtube",
+      "verifiedOn": "2026-11-14",
+      "fallback": "SURFACES",
+      "surfaces": [
+        {
+          "type": "SHORTS",
+          "requires": [],
+          "anyOf": [
+            {
+              "id": "reel_watch_player",
+              "minHeightRatio": 0.6
+            },
+            {
+              "id": "reel_player_page_container",
+              "minHeightRatio": 0.6
+            },
+            {
+              "id": "reel_watch_fragment_root",
+              "minHeightRatio": 0.6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

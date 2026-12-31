@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Lock In</string>
+
+    <string name="onboarding_title">Lock In</string>
+    <string name="onboarding_welcome_body">Al abrir una app de ocio esperas unos segundos y decides si entras. Sin internet ni cuentas: todo se queda en el móvil.</string>
+    <string name="onboarding_step_counter">Paso %1$d de %2$d</string>
+    <string name="onboarding_back">Atrás</string>
+    <string name="onboarding_continue">Continuar</string>
+    <string name="onboarding_finish">Empezar</string>
+    <string name="onboarding_apps_title" tools:ignore="MissingTranslation">¿Qué apps te quitan tiempo?</string>
+    <string name="onboarding_apps_body" tools:ignore="MissingTranslation">Tendrán una pausa antes de abrirse y contarán como ocio.</string>
+    <string name="onboarding_apps_continue_selected" tools:ignore="MissingTranslation">Continuar con %1$d</string>
+    <string name="onboarding_apps_continue_none" tools:ignore="MissingTranslation">Seguir sin elegir</string>
+
+    <string name="onboarding_goal_title">Elige tu punto de partida</string>
+    <string name="onboarding_goal_body">Podrás cambiarlo en Ajustes.</string>
+    <string name="preset_soft">Suave</string>
+    <string name="preset_balanced">Equilibrado</string>
+    <string name="preset_strict">Firme</string>
+
+
+
+
+
+    <string name="onboarding_permissions_body">Sin los dos primeros no hay medidas ni pausas.</string>
+
+
+    <string name="import_error_title">No se pudo actualizar</string>
+    <string name="import_error_body">Seguimos mostrando los últimos datos de las %1$s.</string>
+    <string name="import_error_body_no_date">Seguimos mostrando los últimos datos guardados. Revisa el permiso o inténtalo de nuevo.</string>
+    <string name="today_title">Hoy</string>
+    <string name="today_loading">Cargando datos…</string>
+    <string name="today_permission_title">Falta Acceso de uso</string>
+    <string name="today_permission_body">Actívalo en Ajustes → Acceso de uso.</string>
+    <string name="today_permission_action">Abrir Ajustes</string>
+    <string name="today_import_error">No se pudo actualizar.</string>
+    <string name="today_import_error_synced">No se pudo actualizar; sigues viendo los datos de las %1$s.</string>
+    <string name="today_retry">Reintentar</string>
+    <string name="today_no_data_title">Aún no hay datos de hoy</string>
+    <plurals name="today_blocks_count">
+        <item quantity="one">%1$d bloque</item>
+        <item quantity="other">%1$d bloques</item>
+    </plurals>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_min">%1$d min</string>
+    <string name="today_top_apps_title">Más usadas hoy</string>
+    <string name="today_metric_target">de %1$s</string>
+    <string name="today_metric_blocks_day">Meta: %1$d al día</string>
+    <string name="today_metric_target_none">Meta: nada</string>
+    <string name="today_metric_change" tools:ignore="MissingTranslation">Tocar para cambiar</string>
+    <string name="today_metric_over">%1$s de más</string>
+
+    <string name="goal_screen">Pantalla diaria</string>
+    <string name="goal_leisure">Apps de ocio</string>
+    <string name="goal_unlocks">Desbloqueos</string>
+    <string name="goal_first_hour">Primera hora</string>
+    <string name="goal_pre_sleep">Antes de dormir</string>
+    <string name="goal_blocks">Bloques sin pantalla</string>
+
+    <string name="today_checkin_action">Registrar el día</string>
+    <string name="today_checkin_edit">Editar el registro</string>
+    <string name="checkin_title">Registro de hoy</string>
+    <string name="checkin_screen_time">Pantalla</string>
+    <string name="checkin_unlocks">Desbloqueos</string>
+    <string name="checkin_leisure">Ocio</string>
+    <string name="checkin_minutes">min</string>
+    <string name="checkin_first_hour">¿Primera hora limpia?</string>
+    <string name="checkin_night">¿Noche sin ocio antes de dormir?</string>
+    <string name="checkin_block">¿Bloque sin pantalla de %1$s?</string>
+    <string name="checkin_note">Nota (opcional)</string>
+    <string name="checkin_note_counter">%1$d / %2$d</string>
+    <string name="checkin_save">Guardar</string>
+    <string name="checkin_not_today">Hoy no</string>
+    <string name="checkin_saved">Registro guardado</string>
+    <string name="checkin_error_invalid">Revisa las cifras: deben ser números enteros no negativos.</string>
+
+    <string name="goal_none" tools:ignore="MissingTranslation">Sin meta</string>
+    <string name="goal_nothing" tools:ignore="MissingTranslation">Nada</string>
+    <string name="goal_min_label" tools:ignore="MissingTranslation">Al menos</string>
+    <string name="goal_blocks_option" tools:ignore="MissingTranslation">%1$d al día</string>
+    <string name="goal_max_label" tools:ignore="MissingTranslation">Como mucho</string>
+    <string name="goal_done" tools:ignore="MissingTranslation">Listo</string>
+    <string name="goal_average" tools:ignore="MissingTranslation">Tu media de los últimos 7 días: %1$s</string>
+    <string name="goal_counted_first_hour" tools:ignore="MissingTranslation">Cuánto dura desde que desbloqueas</string>
+    <string name="goal_counted_pre_sleep" tools:ignore="MissingTranslation">Cuánto rato antes de dormirte</string>
+    <string name="goal_counted_block" tools:ignore="MissingTranslation">Cuánto dura un bloque</string>
+    <string name="settings_goals" tools:ignore="MissingTranslation">Metas</string>
+    <string name="settings_goals_none" tools:ignore="MissingTranslation">Ninguna</string>
+    <string name="settings_goals_note" tools:ignore="MissingTranslation">Solo se muestran en Hoy. No bloquean nada.</string>
+    <plurals name="settings_goals_count" tools:ignore="MissingTranslation">
+        <item quantity="one">%1$d puesta</item>
+        <item quantity="other">%1$d puestas</item>
+    </plurals>
+
+    <string name="progress_title">Progreso</string>
+    <string name="progress_screen_title">Media al día</string>
+    <string name="progress_no_data">Sin datos todavía</string>
+    <string name="progress_vs_baseline_equal">Igual que al empezar</string>
+    <string name="progress_vs_baseline_less">%1$s menos que al empezar</string>
+    <string name="progress_vs_baseline_more">%1$s más que al empezar</string>
+    <string name="progress_baseline_label">Al empezar, %1$s</string>
+    <string name="progress_chart_summary">Resumen del gráfico: %1$s</string>
+    <string name="progress_chart_bar_description">%1$s, %2$s</string>
+    <string name="progress_chart_selected">%1$s %2$s: %3$s</string>
+    <plurals name="progress_missing_days">
+        <item quantity="one">Falta el dato de %1$d día</item>
+        <item quantity="other">Faltan datos de %1$d días</item>
+    </plurals>
+    <string name="progress_leisure_title">Media de ocio al día</string>
+    <string name="progress_pauses_title">Cuando salta la pausa</string>
+    <string name="progress_pauses_empty">En los últimos 7 días no ha saltado ninguna pausa</string>
+    <plurals name="progress_pauses_closed">
+        <item quantity="one">Cerraste la app en %1$d de %2$d pausa</item>
+        <item quantity="other">Cerraste la app en %1$d de %2$d pausas</item>
+    </plurals>
+    <plurals name="progress_pauses_left">
+        <item quantity="one">%1$d vez saliste sin elegir</item>
+        <item quantity="other">%1$d veces saliste sin elegir</item>
+    </plurals>
+    <plurals name="progress_pauses_reopened">
+        <item quantity="one">%1$d vez volviste a abrirla antes de 5 minutos</item>
+        <item quantity="other">%1$d veces volviste a abrirla antes de 5 minutos</item>
+    </plurals>
+    <string name="progress_pauses_app_row">%1$d de %2$d</string>
+    <string name="progress_review_achievement">Un logro</string>
+    <string name="progress_review_pattern">Un patrón</string>
+    <string name="progress_review_experiment">Un experimento</string>
+    <string name="progress_review_action">Revisar la semana</string>
+    <string name="progress_review_edit">Editar la revisión</string>
+    <string name="progress_review_empty">Esta semana todavía no has escrito nada.</string>
+    <string name="progress_review_dialog_title">La semana en tres frases</string>
+    <string name="progress_review_dialog_body">Semana del %1$s.</string>
+    <string name="progress_review_save">Guardar revisión</string>
+    <string name="progress_review_invalid">Completa los tres campos.</string>
+    <string name="progress_review_saved">Revisión guardada</string>
+
+    <string name="settings_apps_title">Apps con pausa</string>
+    <string name="settings_home_apps_title">Apps del inicio</string>
+    <string name="settings_swipe_left">Deslizar a la izquierda</string>
+    <string name="settings_swipe_right">Deslizar a la derecha</string>
+    <string name="settings_swipe_nothing">Nada</string>
+    <string name="settings_swipe_camera">Cámara</string>
+    <plurals name="settings_home_apps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="settings_apps_active_count">
+        <item quantity="one">%1$d activa</item>
+        <item quantity="other">%1$d activas</item>
+    </plurals>
+    <string name="settings_apps_search">Buscar app</string>
+    <string name="settings_apps_no_results">No hay ninguna app con ese nombre</string>
+    <string name="settings_app_pause">Pausa al abrir</string>
+    <string name="settings_app_leisure">Cuenta como ocio</string>
+    <string name="settings_app_leisure_note">Marcarla vale desde hoy; desmarcarla tarda 24 horas. Los días anteriores no se tocan.</string>
+    <string name="settings_app_fallback">Si no se reconoce la parte, pausar la app entera</string>
+    <string name="settings_app_budget">Tiempo al día</string>
+    <string name="settings_app_budget_other">Otro</string>
+    <string name="settings_app_budget_unit">min</string>
+    <string name="settings_app_surfaces">Partes que se bloquean</string>
+    <string name="settings_leisure_budget">Límite de ocio</string>
+    <string name="settings_scroll" tools:ignore="MissingTranslation">Cierre del scroll</string>
+    <string name="settings_scroll_off" tools:ignore="MissingTranslation">Apagado</string>
+    <string name="settings_scroll_value" tools:ignore="MissingTranslation">%1$d min · %2$s</string>
+    <string name="settings_scroll_enable" tools:ignore="MissingTranslation">Cerrar el scroll</string>
+    <string name="settings_scroll_enable_note" tools:ignore="MissingTranslation">Al gastar los minutos, se cierran todas las apps de scroll a la vez.</string>
+    <string name="settings_scroll_minutes" tools:ignore="MissingTranslation">Minutos cada vez</string>
+    <string name="settings_scroll_closed" tools:ignore="MissingTranslation">Después, cerrado durante</string>
+    <string name="settings_scroll_times" tools:ignore="MissingTranslation">Veces al día</string>
+    <string name="settings_scroll_times_one" tools:ignore="MissingTranslation">1 vez al día</string>
+    <string name="settings_scroll_times_many" tools:ignore="MissingTranslation">%1$d veces al día</string>
+    <string name="settings_scroll_times_none" tools:ignore="MissingTranslation">Sin tope</string>
+    <string name="settings_scroll_times_unlimited" tools:ignore="MissingTranslation">sin tope</string>
+    <string name="settings_scroll_times_chip_one" tools:ignore="MissingTranslation">1 vez</string>
+    <string name="settings_scroll_times_chip_many" tools:ignore="MissingTranslation">%1$d veces</string>
+    <string name="settings_scroll_schedule" tools:ignore="MissingTranslation">Horario</string>
+    <string name="settings_scroll_opens" tools:ignore="MissingTranslation">Se abre</string>
+    <string name="settings_scroll_closes" tools:ignore="MissingTranslation">Se cierra</string>
+    <string name="settings_scroll_decrease" tools:ignore="MissingTranslation">Bajar %1$s</string>
+    <string name="settings_scroll_increase" tools:ignore="MissingTranslation">Subir %1$s</string>
+    <string name="settings_scroll_summary" tools:ignore="MissingTranslation">%1$d min cada vez, %2$s, de %3$s a %4$s. Se cambia en Ajustes.</string>
+    <string name="home_scroll_hint" tools:ignore="MissingTranslation">Escribe el nombre entero</string>
+    <string name="settings_leisure_budget_off">Sin límite</string>
+    <string name="settings_leisure_budget_hours">%1$d h</string>
+    <string name="settings_minutes">%1$d min</string>
+    <string name="surface_reels">Reels</string>
+    <string name="surface_stories">Historias</string>
+    <string name="surface_shorts">Shorts</string>
+    <string name="settings_messages_title">Mensajes</string>
+    <string name="settings_message_tone">Tono</string>
+    <string name="settings_message_add">Añadir mensaje</string>
+    <string name="settings_message_field">Mensaje</string>
+    <string name="settings_message_edit">Editar mensaje</string>
+    <string name="settings_message_save">Guardar</string>
+    <string name="settings_message_delete">Borrar</string>
+    <string name="settings_message_restore">Volver al original</string>
+    <string name="tone_neutral">Neutro</string>
+    <string name="tone_direct">Directo</string>
+    <string name="tone_hard">Duro</string>
+    <string name="tone_compassionate">Amable</string>
+    <string name="settings_preset">Intensidad</string>
+    <string name="settings_preset_behavior">Pausa de %1$d s · %2$d min al día por app</string>
+    <string name="settings_preset_strict_extra">. Hay que mantener pulsado para entrar. Dentro de los minutos que elijas, vuelves sin otra pausa.</string>
+    <string name="settings_when_today">hoy a las %1$s</string>
+    <string name="settings_when_tomorrow">mañana a las %1$s</string>
+    <string name="settings_when_automatic">al activar la hora y la zona horaria automáticas</string>
+    <string name="settings_pending_from">%1$s desde %2$s</string>
+    <string name="settings_pending_auto">%1$s %2$s</string>
+    <string name="settings_apps_pending_from">Lo que has aflojado vale desde %1$s.</string>
+    <string name="settings_apps_pending_auto">Lo que has aflojado vale %1$s.</string>
+    <string name="settings_permission_secure">Ajustes seguros</string>
+    <string name="settings_permission_secure_body">Para la escala de grises con el scroll y reactivar la accesibilidad si se cae. Se concede por ADB y se puede revocar.</string>
+    <string name="settings_open_notifications">Abrir notificaciones</string>
+    <string name="settings_open_accessibility">Abrir accesibilidad</string>
+    <string name="settings_open_battery">Abrir batería</string>
+    <string name="settings_open_app">Ajustes de la app</string>
+    <string name="settings_back">Atrás</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_corruption_title">Configuración restablecida</string>
+    <string name="settings_corruption_body">El archivo local no se pudo leer y volvimos a los valores por defecto. Tus mediciones no se han tocado.</string>
+    <string name="settings_corruption_dismiss">Entendido</string>
+    <string name="settings_permissions_title">Permisos</string>
+    <string name="settings_permissions_ok">Todo en orden</string>
+    <plurals name="settings_permissions_missing_count">
+        <item quantity="one">Falta %1$d permiso</item>
+        <item quantity="other">Faltan %1$d permisos</item>
+    </plurals>
+    <string name="settings_permissions_notice_one">Falta %1$s</string>
+    <string name="settings_permissions_notice_many">Faltan %1$s</string>
+    <string name="settings_permissions_review">Revisar permisos</string>
+    <string name="settings_permission_usage">Acceso de uso</string>
+    <string name="settings_permission_usage_body">Mide tiempo y aperturas por app. No lee contenido, mensajes ni teclado.</string>
+    <string name="settings_permission_notifications">Notificaciones</string>
+    <string name="settings_permission_notifications_body">Aviso diario de registro y revisión semanal. Si lo deniegas, la app sigue midiendo y lo indica.</string>
+    <string name="settings_permission_accessibility">Accesibilidad</string>
+    <string name="settings_permission_accessibility_body">Para saber qué app abres y mostrar la pausa. No lee textos ni contraseñas.</string>
+    <string name="settings_permission_battery">Batería</string>
+    <string name="settings_permission_battery_body">Sin restricciones, para que Android no pare las pausas.</string>
+    <string name="settings_status_granted">Concedido</string>
+    <string name="settings_status_denied">Denegado</string>
+    <string name="settings_status_checking">Comprobando…</string>
+    <string name="settings_status_unrestricted">Sin restricciones</string>
+    <string name="settings_status_optimized">Con optimización</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_data_title">Tus datos</string>
+    <string name="settings_data_never">Sin importar</string>
+    <string name="settings_data_last">Última: %1$s</string>
+    <string name="settings_export_csv">Exportar CSV</string>
+    <string name="settings_export_json">Exportar JSON</string>
+    <string name="settings_export_success">Exportación guardada</string>
+    <string name="settings_export_error">No se pudo exportar. Prueba otra ubicación.</string>
+    <string name="settings_last_sync">Última importación: %1$s</string>
+    <string name="settings_delete_title">Borrar mediciones</string>
+    <string name="settings_delete_action">Borrar mediciones y registro</string>
+    <string name="settings_delete_body">Se borrarán las mediciones, los registros y las revisiones semanales de este móvil. No se puede deshacer.</string>
+    <string name="settings_delete_confirm">Borrar</string>
+    <string name="settings_delete_done">Mediciones borradas</string>
+    <string name="settings_delete_error">No se pudieron borrar los datos</string>
+
+    <string name="cancel">Cancelar</string>
+
+    <string name="tab_today">Hoy</string>
+    <string name="tab_progress">Progreso</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <string name="reminders_channel_name">Recordatorios de Lock In</string>
+    <string name="reminders_channel_description">Registro diario y revisión semanal</string>
+    <string name="reminders_checkin_title">Registra tu día</string>
+    <string name="reminders_checkin_body">2 minutos: pantalla, desbloqueos y apps de ocio. Sin culpa.</string>
+    <string name="reminders_weekly_title">Revisión semanal</string>
+    <string name="reminders_weekly_body">Un logro, un patrón y un experimento para la próxima semana.</string>
+    <string name="settings_reminders_title">Recordatorios</string>
+    <string name="settings_reminders_on">Activados</string>
+    <string name="settings_reminders_off">Desactivados</string>
+    <string name="settings_reminder_time" tools:ignore="MissingTranslation">Hora</string>
+    <string name="settings_reminder_day" tools:ignore="MissingTranslation">Día</string>
+    <string name="settings_hours_title" tools:ignore="MissingTranslation">Tus horas</string>
+    <string name="settings_hours_value" tools:ignore="MissingTranslation">Noche de %1$s a %2$s</string>
+    <string name="settings_hours_note" tools:ignore="MissingTranslation">Sirven para calcular «Primera hora», «Antes de dormir» y los bloques sin pantalla.</string>
+    <string name="settings_hours_night" tools:ignore="MissingTranslation">Tu noche</string>
+    <string name="settings_hours_day" tools:ignore="MissingTranslation">Tu día</string>
+    <string name="settings_hours_start" tools:ignore="MissingTranslation">Empieza</string>
+    <string name="settings_hours_end" tools:ignore="MissingTranslation">Termina</string>
+    <string name="protection_stopped_title">Las pausas están paradas</string>
+    <string name="protection_stopped_body">Android detuvo el servicio de accesibilidad.</string>
+    <string name="protection_disabled_title">Falta el permiso de accesibilidad</string>
+    <string name="protection_disabled_body">El servicio de accesibilidad está apagado: actívalo en Ajustes → Accesibilidad → Lock In.</string>
+    <string name="protection_restricted_hint">Si sale «Ajuste restringido», ve a la información de la app → ⋮ → Permitir ajustes restringidos. Si no aparece, como en HyperOS, se permite por ADB: el comando está en docs/SETUP.md.</string>
+    <string name="protection_last_exit">Android cerró Lock In el %1$s: %2$s.</string>
+    <string name="protection_exit_cleanup">limpieza de memoria del sistema (Recientes o Seguridad)</string>
+    <string name="protection_exit_low_memory">el móvil se quedó sin memoria</string>
+    <string name="protection_exit_crash">error de Lock In</string>
+    <string name="protection_exit_anr">Lock In dejó de responder</string>
+    <string name="protection_exit_force_stop">se forzó la detención</string>
+    <string name="protection_exit_update">actualización de la app</string>
+    <string name="protection_exit_other">Android no indica el motivo</string>
+    <string name="protection_repair">Reactivar ahora</string>
+    <string name="protection_repairing">Reactivando…</string>
+    <string name="protection_repair_failed">Android no lo volvió a encender: en Accesibilidad, apaga Lock In y vuelve a encenderlo.</string>
+    <string name="protection_manual_fix">En Accesibilidad, apaga Lock In y vuelve a encenderlo.</string>
+    <string name="protection_xiaomi_tip">En HyperOS, activa Inicio automático y fija Lock In con el candado en Recientes para que no se cierre.</string>
+    <string name="protection_open_autostart">Abrir Inicio automático</string>
+    <string name="settings_status_running">Activo</string>
+    <string name="settings_status_stopped">Detenido por Android</string>
+    <string name="settings_status_disabled">Desactivado</string>
+    <string name="home_all_apps">Todas las apps</string>
+    <string name="home_back">Volver al inicio</string>
+    <string name="mode_before_title" tools:ignore="MissingTranslation">Me voy a dormir</string>
+    <string name="mode_before_summary" tools:ignore="MissingTranslation">%1$d min antes</string>
+    <string name="mode_now" tools:ignore="MissingTranslation">Ahora</string>
+    <string name="mode_focus_title" tools:ignore="MissingTranslation">Concentrarme</string>
+    <string name="mode_before_body" tools:ignore="MissingTranslation">El ocio y el scroll se cierran al empezar.</string>
+    <string name="mode_before_when" tools:ignore="MissingTranslation">¿Cuánto falta para acostarte?</string>
+    <string name="mode_before_first_hour" tools:ignore="MissingTranslation">Al despertar, sin ocio durante</string>
+    <string name="mode_focus_body" tools:ignore="MissingTranslation">Cierra el ocio y el scroll.</string>
+    <string name="mode_focus_duration" tools:ignore="MissingTranslation">Durante</string>
+    <string name="mode_focus_endless" tools:ignore="MissingTranslation">Hasta que lo pare</string>
+    <string name="mode_phase_sleeping" tools:ignore="MissingTranslation">Estás durmiendo</string>
+    <string name="mode_phase_focus" tools:ignore="MissingTranslation">Concentración</string>
+    <string name="mode_phrase_before" tools:ignore="MissingTranslation">El ocio y el scroll están cerrados hasta que te acuestes.</string>
+    <string name="mode_phrase_sleeping" tools:ignore="MissingTranslation">Solo suena lo que elegiste. Mirar la hora no cuenta como despertarse.</string>
+    <string name="mode_phrase_first_hour" tools:ignore="MissingTranslation">Los avisos vuelven. El ocio y el scroll siguen cerrados hasta que acabe.</string>
+    <string name="mode_phrase_focus" tools:ignore="MissingTranslation">Al terminar verás todos los avisos que han llegado.</string>
+    <string name="mode_phrase_sleeping_off" tools:ignore="MissingTranslation">El ocio y el scroll siguen cerrados.</string>
+    <string name="mode_phrase_first_hour_off" tools:ignore="MissingTranslation">El ocio y el scroll siguen cerrados hasta que acabe.</string>
+    <string name="mode_phrase_focus_off" tools:ignore="MissingTranslation">El ocio y el scroll están cerrados.</string>
+    <string name="sound_title" tools:ignore="MissingTranslation">Qué puede sonar</string>
+    <string name="sound_change" tools:ignore="MissingTranslation">Cambiar</string>
+    <string name="sound_intro" tools:ignore="MissingTranslation">Lo demás llega sin ruido y lo ves al terminar.</string>
+    <string name="sound_calls" tools:ignore="MissingTranslation">Llamadas</string>
+    <string name="sound_repeat" tools:ignore="MissingTranslation">Suena si llaman dos veces seguidas</string>
+    <string name="sound_apps" tools:ignore="MissingTranslation">Apps</string>
+    <string name="sound_apps_choose" tools:ignore="MissingTranslation">Elegir app por app</string>
+    <string name="sound_apps_read" tools:ignore="MissingTranslation">Lock In tendrá que leer los avisos</string>
+    <string name="sound_apps_privacy" tools:ignore="MissingTranslation">No guarda ni mira lo que dicen.</string>
+    <string name="sound_favorites_note" tools:ignore="MissingTranslation">Los favoritos son los contactos que marcas con una estrella en tu agenda.</string>
+    <string name="sound_messages_note" tools:ignore="MissingTranslation">SMS y apps que avisan como mensajes.</string>
+    <string name="sound_no_dnd" tools:ignore="MissingTranslation">Para callar los avisos, deja que Lock In use No molestar.</string>
+    <string name="sound_no_alerts" tools:ignore="MissingTranslation">Para que suenen, deja que Lock In te mande avisos.</string>
+    <string name="sound_grant" tools:ignore="MissingTranslation">Dar permiso</string>
+    <string name="sound_nobody" tools:ignore="MissingTranslation">Nadie</string>
+    <string name="sound_favorites" tools:ignore="MissingTranslation">Favoritos</string>
+    <string name="sound_contacts" tools:ignore="MissingTranslation">Contactos</string>
+    <string name="sound_all" tools:ignore="MissingTranslation">Todos</string>
+    <string name="sound_can_sound" tools:ignore="MissingTranslation">Podrá sonar</string>
+    <string name="sound_repeat_who" tools:ignore="MissingTranslation">Quien llama dos veces: Suena</string>
+    <string name="sound_alarms" tools:ignore="MissingTranslation">Alarmas: Siempre</string>
+    <string name="sound_line" tools:ignore="MissingTranslation">%1$s: %2$s</string>
+    <string name="sound_alert" tools:ignore="MissingTranslation">Aviso nuevo</string>
+    <string name="sound_channel" tools:ignore="MissingTranslation">Avisos de apps elegidas</string>
+    <string name="sound_focus_body" tools:ignore="MissingTranslation">Cierra el ocio y el scroll, y calla lo que no elijas.</string>
+    <string name="mode_sleep_now" tools:ignore="MissingTranslation">Me acuesto ya</string>
+    <string name="mode_woke" tools:ignore="MissingTranslation">Ya me he despertado</string>
+    <string name="mode_exit_early" tools:ignore="MissingTranslation">Salir antes</string>
+    <string name="mode_exit_detail" tools:ignore="MissingTranslation">Hay que esperar la cuenta atrás entera. Puedes quedarte cuando quieras.</string>
+    <string name="mode_since" tools:ignore="MissingTranslation">Desde las %1$s</string>
+    <string name="mode_stay" tools:ignore="MissingTranslation">Me quedo</string>
+    <string name="mode_finish" tools:ignore="MissingTranslation">Terminar</string>
+    <string name="mode_wake_title" tools:ignore="MissingTranslation">¿Te has despertado?</string>
+    <string name="mode_wake_detail" tools:ignore="MissingTranslation">Han pasado más de 3 horas desde que te acostaste.</string>
+    <string name="mode_wake_yes" tools:ignore="MissingTranslation">Sí, empezar el día</string>
+    <string name="mode_wake_no" tools:ignore="MissingTranslation">No, sigo durmiendo</string>
+    <string name="mode_seconds" tools:ignore="MissingTranslation">%1$d s</string>
+</resources>

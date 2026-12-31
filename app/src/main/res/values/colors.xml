@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#F3F2EE</color>
+    <color name="home_background">#131517</color>
+    <color name="lock_foreground">#2B2F33</color>
+</resources>

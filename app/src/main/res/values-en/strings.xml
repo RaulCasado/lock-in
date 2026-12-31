@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lock In</string>
+
+    <string name="onboarding_title">Lock In</string>
+    <string name="onboarding_welcome_body">When you open a leisure app you wait a few seconds and decide whether to go in. No internet, no accounts: everything stays on your phone.</string>
+    <string name="onboarding_step_counter">Step %1$d of %2$d</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_finish">Start</string>
+
+    <string name="onboarding_goal_title">Choose your starting point</string>
+    <string name="onboarding_goal_body">You can change it in Settings.</string>
+    <string name="preset_soft">Soft</string>
+    <string name="preset_balanced">Balanced</string>
+    <string name="preset_strict">Firm</string>
+
+
+
+
+
+    <string name="onboarding_permissions_body">Without the first two there are no measurements and no pauses.</string>
+
+
+    <string name="import_error_title">Could not refresh</string>
+    <string name="import_error_body">Still showing the latest data from %1$s.</string>
+    <string name="import_error_body_no_date">Still showing the latest saved data. Check the permission or try again.</string>
+    <string name="today_title">Today</string>
+    <string name="today_loading">Loading data…</string>
+    <string name="today_permission_title">Usage access is missing</string>
+    <string name="today_permission_body">Enable it in Settings → Usage access.</string>
+    <string name="today_permission_action">Open Settings</string>
+    <string name="today_import_error">Could not refresh.</string>
+    <string name="today_import_error_synced">Could not refresh; still showing data from %1$s.</string>
+    <string name="today_retry">Try again</string>
+    <string name="today_no_data_title">No data for today yet</string>
+    <plurals name="today_blocks_count">
+        <item quantity="one">%1$d block</item>
+        <item quantity="other">%1$d blocks</item>
+    </plurals>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_hm">%1$d h %2$d min</string>
+    <string name="duration_min">%1$d min</string>
+    <string name="today_top_apps_title">Most used today</string>
+    <string name="today_metric_target">out of %1$s</string>
+    <string name="today_metric_blocks_day">Goal: %1$d a day</string>
+    <string name="today_metric_target_none">Goal: none</string>
+    <string name="today_metric_over">%1$s over</string>
+
+    <string name="goal_screen">Daily screen time</string>
+    <string name="goal_leisure">Leisure apps</string>
+    <string name="goal_unlocks">Unlocks</string>
+    <string name="goal_first_hour">First hour</string>
+    <string name="goal_pre_sleep">Before sleep</string>
+    <string name="goal_blocks">Screen-free blocks</string>
+
+    <string name="today_checkin_action">Log the day</string>
+    <string name="today_checkin_edit">Edit the log</string>
+    <string name="checkin_title">Today\'s check-in</string>
+    <string name="checkin_screen_time">Screen</string>
+    <string name="checkin_unlocks">Unlocks</string>
+    <string name="checkin_leisure">Leisure</string>
+    <string name="checkin_minutes">min</string>
+    <string name="checkin_first_hour">Was the first hour clean?</string>
+    <string name="checkin_night">No leisure before sleep?</string>
+    <string name="checkin_block">A %1$s screen-free block?</string>
+    <string name="checkin_note">Note (optional)</string>
+    <string name="checkin_note_counter">%1$d / %2$d</string>
+    <string name="checkin_save">Save</string>
+    <string name="checkin_not_today">Not today</string>
+    <string name="checkin_saved">Check-in saved</string>
+    <string name="checkin_error_invalid">Check the numbers: they must be non-negative integers.</string>
+
+    <string name="progress_title">Progress</string>
+    <string name="progress_screen_title">Daily average</string>
+    <string name="progress_no_data">No data yet</string>
+    <string name="progress_vs_baseline_equal">Same as at the start</string>
+    <string name="progress_vs_baseline_less">%1$s less than at the start</string>
+    <string name="progress_vs_baseline_more">%1$s more than at the start</string>
+    <string name="progress_baseline_label">At the start, %1$s</string>
+    <string name="progress_chart_summary">Chart summary: %1$s</string>
+    <string name="progress_chart_bar_description">%1$s, %2$s</string>
+    <string name="progress_chart_selected">%1$s %2$s: %3$s</string>
+    <plurals name="progress_missing_days">
+        <item quantity="one">Missing data for %1$d day</item>
+        <item quantity="other">Missing data for %1$d days</item>
+    </plurals>
+    <string name="progress_leisure_title">Daily leisure average</string>
+    <string name="progress_pauses_title">When the pause appears</string>
+    <string name="progress_pauses_empty">No pause has appeared in the last 7 days</string>
+    <plurals name="progress_pauses_closed">
+        <item quantity="one">You closed the app in %1$d of %2$d pause</item>
+        <item quantity="other">You closed the app in %1$d of %2$d pauses</item>
+    </plurals>
+    <plurals name="progress_pauses_left">
+        <item quantity="one">%1$d time you left without choosing</item>
+        <item quantity="other">%1$d times you left without choosing</item>
+    </plurals>
+    <plurals name="progress_pauses_reopened">
+        <item quantity="one">%1$d time you reopened it within 5 minutes</item>
+        <item quantity="other">%1$d times you reopened it within 5 minutes</item>
+    </plurals>
+    <string name="progress_pauses_app_row">%1$d of %2$d</string>
+    <string name="progress_review_achievement">One achievement</string>
+    <string name="progress_review_pattern">One pattern</string>
+    <string name="progress_review_experiment">One experiment</string>
+    <string name="progress_review_action">Review the week</string>
+    <string name="progress_review_edit">Edit the review</string>
+    <string name="progress_review_empty">You have not written anything this week yet.</string>
+    <string name="progress_review_dialog_title">The week in three sentences</string>
+    <string name="progress_review_dialog_body">Week of %1$s.</string>
+    <string name="progress_review_save">Save review</string>
+    <string name="progress_review_invalid">Complete all three fields.</string>
+    <string name="progress_review_saved">Review saved</string>
+
+    <string name="settings_apps_title">Apps with pause</string>
+    <string name="settings_home_apps_title">Home apps</string>
+    <string name="settings_swipe_left">Swipe left</string>
+    <string name="settings_swipe_right">Swipe right</string>
+    <string name="settings_swipe_nothing">Nothing</string>
+    <string name="settings_swipe_camera">Camera</string>
+    <plurals name="settings_home_apps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="settings_apps_active_count">
+        <item quantity="one">%1$d active</item>
+        <item quantity="other">%1$d active</item>
+    </plurals>
+    <string name="settings_apps_search">Search app</string>
+    <string name="settings_apps_no_results">No app with that name</string>
+    <string name="settings_app_pause">Pause on open</string>
+    <string name="settings_app_leisure">Counts as leisure</string>
+    <string name="settings_app_leisure_note">Marking it applies from today; unmarking it takes 24 hours. Earlier days stay as they are.</string>
+    <string name="settings_app_fallback">If the part is not recognized, pause the whole app</string>
+    <string name="settings_app_budget">Daily time</string>
+    <string name="settings_app_budget_other">Other</string>
+    <string name="settings_app_budget_unit">min</string>
+    <string name="settings_app_surfaces">Blocked parts</string>
+    <string name="settings_leisure_budget">Leisure limit</string>
+    <string name="settings_leisure_budget_off">No limit</string>
+    <string name="settings_leisure_budget_hours">%1$d h</string>
+    <string name="settings_minutes">%1$d min</string>
+    <string name="surface_reels">Reels</string>
+    <string name="surface_stories">Stories</string>
+    <string name="surface_shorts">Shorts</string>
+    <string name="settings_messages_title">Messages</string>
+    <string name="settings_message_tone">Tone</string>
+    <string name="settings_message_add">Add message</string>
+    <string name="settings_message_field">Message</string>
+    <string name="settings_message_edit">Edit message</string>
+    <string name="settings_message_save">Save</string>
+    <string name="settings_message_delete">Delete</string>
+    <string name="settings_message_restore">Restore original</string>
+    <string name="tone_neutral">Neutral</string>
+    <string name="tone_direct">Direct</string>
+    <string name="tone_hard">Hard</string>
+    <string name="tone_compassionate">Kind</string>
+    <string name="settings_preset">Intensity</string>
+    <string name="settings_preset_behavior">Pause %1$d s · %2$d min a day per app</string>
+    <string name="settings_preset_strict_extra">. You have to press and hold to enter. Within the minutes you choose, you come back without another pause.</string>
+    <string name="settings_when_today">today at %1$s</string>
+    <string name="settings_when_tomorrow">tomorrow at %1$s</string>
+    <string name="settings_when_automatic">when automatic time and time zone are turned on</string>
+    <string name="settings_pending_from">%1$s from %2$s</string>
+    <string name="settings_pending_auto">%1$s %2$s</string>
+    <string name="settings_apps_pending_from">What you\'ve relaxed takes effect from %1$s.</string>
+    <string name="settings_apps_pending_auto">What you\'ve relaxed takes effect %1$s.</string>
+    <string name="settings_permission_secure">Secure settings</string>
+    <string name="settings_permission_secure_body">For grayscale while scrolling and to restart accessibility if it stops. Granted over ADB and revocable.</string>
+    <string name="settings_open_notifications">Open notifications</string>
+    <string name="settings_open_accessibility">Open accessibility</string>
+    <string name="settings_open_battery">Open battery</string>
+    <string name="settings_open_app">App settings</string>
+    <string name="settings_back">Back</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_corruption_title">Configuration reset</string>
+    <string name="settings_corruption_body">The local file could not be read, so we restored the defaults. Your measurements were not touched.</string>
+    <string name="settings_corruption_dismiss">Got it</string>
+    <string name="settings_permissions_title">Permissions</string>
+    <string name="settings_permissions_ok">All good</string>
+    <plurals name="settings_permissions_missing_count">
+        <item quantity="one">%1$d permission missing</item>
+        <item quantity="other">%1$d permissions missing</item>
+    </plurals>
+    <string name="settings_permissions_notice_one">%1$s is missing</string>
+    <string name="settings_permissions_notice_many">Missing: %1$s</string>
+    <string name="settings_permissions_review">Review permissions</string>
+    <string name="settings_permission_usage">Usage access</string>
+    <string name="settings_permission_usage_body">Measures time and opens per app. It does not read content, messages or the keyboard.</string>
+    <string name="settings_permission_notifications">Notifications</string>
+    <string name="settings_permission_notifications_body">Daily check-in and weekly review reminder. If denied, the app keeps measuring and says so.</string>
+    <string name="settings_permission_accessibility">Accessibility</string>
+    <string name="settings_permission_accessibility_body">To know which app you open and show the pause. It does not read text or passwords.</string>
+    <string name="settings_permission_battery">Battery</string>
+    <string name="settings_permission_battery_body">Unrestricted, so Android does not stop the pauses.</string>
+    <string name="settings_status_granted">Granted</string>
+    <string name="settings_status_denied">Denied</string>
+    <string name="settings_status_checking">Checking…</string>
+    <string name="settings_status_unrestricted">Unrestricted</string>
+    <string name="settings_status_optimized">Optimized</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_data_title">Your data</string>
+    <string name="settings_data_never">Never imported</string>
+    <string name="settings_data_last">Last: %1$s</string>
+    <string name="settings_export_csv">Export CSV</string>
+    <string name="settings_export_json">Export JSON</string>
+    <string name="settings_export_success">Export saved</string>
+    <string name="settings_export_error">Could not export. Try another location.</string>
+    <string name="settings_last_sync">Last import: %1$s</string>
+    <string name="settings_delete_title">Delete measurements</string>
+    <string name="settings_delete_action">Delete measurements and check-ins</string>
+    <string name="settings_delete_body">Measurements, check-ins and weekly reviews on this phone will be deleted. This cannot be undone.</string>
+    <string name="settings_delete_confirm">Delete</string>
+    <string name="settings_delete_done">Measurements deleted</string>
+    <string name="settings_delete_error">Could not delete the data</string>
+
+    <string name="cancel">Cancel</string>
+
+    <string name="tab_today">Today</string>
+    <string name="tab_progress">Progress</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="reminders_channel_name">Lock In reminders</string>
+    <string name="reminders_channel_description">Daily check-in and weekly review</string>
+    <string name="reminders_checkin_title">Log your day</string>
+    <string name="reminders_checkin_body">2 minutes: screen time, unlocks and leisure apps. No guilt.</string>
+    <string name="reminders_weekly_title">Weekly review</string>
+    <string name="reminders_weekly_body">One win, one pattern and one experiment for next week.</string>
+    <string name="settings_reminders_title">Reminders</string>
+    <string name="settings_reminders_on">On</string>
+    <string name="settings_reminders_off">Off</string>
+    <string name="protection_stopped_title">Pauses are stopped</string>
+    <string name="protection_stopped_body">Android stopped the accessibility service.</string>
+    <string name="protection_disabled_title">Accessibility permission is missing</string>
+    <string name="protection_disabled_body">The accessibility service is off: turn it on in Settings → Accessibility → Lock In.</string>
+    <string name="protection_restricted_hint">If it says “Restricted setting”, go to app info → ⋮ → Allow restricted settings. If it is not there, as on HyperOS, allow it over ADB: the command is in docs/SETUP.md.</string>
+    <string name="protection_last_exit">Android closed Lock In on %1$s: %2$s.</string>
+    <string name="protection_exit_cleanup">system memory cleanup (Recents or Security)</string>
+    <string name="protection_exit_low_memory">the phone ran out of memory</string>
+    <string name="protection_exit_crash">Lock In error</string>
+    <string name="protection_exit_anr">Lock In stopped responding</string>
+    <string name="protection_exit_force_stop">it was force stopped</string>
+    <string name="protection_exit_update">app update</string>
+    <string name="protection_exit_other">Android gives no reason</string>
+    <string name="protection_repair">Reactivate now</string>
+    <string name="protection_repairing">Reactivating…</string>
+    <string name="protection_repair_failed">Android did not turn it back on: in Accessibility, switch Lock In off and on again.</string>
+    <string name="protection_manual_fix">In Accessibility, switch Lock In off and on again.</string>
+    <string name="protection_xiaomi_tip">On HyperOS, allow Autostart and lock Lock In in Recents so it is not closed.</string>
+    <string name="protection_open_autostart">Open Autostart</string>
+    <string name="settings_status_running">Running</string>
+    <string name="settings_status_stopped">Stopped by Android</string>
+    <string name="settings_status_disabled">Off</string>
+    <string name="home_all_apps">All apps</string>
+    <string name="home_back">Back to home</string>
+</resources>

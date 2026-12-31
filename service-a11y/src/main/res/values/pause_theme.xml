@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pause_background">#FF0C0E0D</color>
+
+    <!-- Opaque, dark from the first frame: no white starting window, no app-icon splash,
+         no open/close animation. The pause replaces the blocked app's pixels in one frame. -->
+    <style name="Theme.LockIn.Pause" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pause_background</item>
+        <item name="android:colorBackground">@color/pause_background</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowSplashScreenBackground">@color/pause_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/pause_splash_blank</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    </style>
+</resources>

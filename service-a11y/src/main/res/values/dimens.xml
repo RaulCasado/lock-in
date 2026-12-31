@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="overlay_side_padding">24dp</dimen>
+    <dimen name="overlay_top_padding">24dp</dimen>
+    <dimen name="overlay_bottom_padding">16dp</dimen>
+    <dimen name="overlay_label_text_size">16sp</dimen>
+    <dimen name="overlay_headline_text_size">32sp</dimen>
+    <dimen name="overlay_countdown_spacing">40dp</dimen>
+    <dimen name="overlay_countdown_text_size">56sp</dimen>
+    <dimen name="overlay_detail_spacing">16dp</dimen>
+    <dimen name="overlay_body_text_size">16sp</dimen>
+    <dimen name="overlay_picker_spacing">24dp</dimen>
+    <dimen name="overlay_picker_height">216dp</dimen>
+    <dimen name="overlay_picker_text_size">30sp</dimen>
+    <dimen name="overlay_button_spacing">8dp</dimen>
+    <dimen name="overlay_button_min_height">52dp</dimen>
+    <dimen name="overlay_button_horizontal_padding">20dp</dimen>
+    <dimen name="overlay_button_vertical_padding">14dp</dimen>
+    <dimen name="overlay_button_text_size">14sp</dimen>
+</resources>

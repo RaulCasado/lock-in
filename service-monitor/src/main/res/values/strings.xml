@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="monitor_channel">Estado de Lock In</string>
+    <string name="monitor_channel_description">Servicio local de medición y pausas. Sin red.</string>
+    <string name="monitor_title_active">Protección activa</string>
+    <string name="monitor_title_degraded">Protección degradada</string>
+    <string name="monitor_body_active">Pausas y medición activas. Tus datos se quedan en el móvil.</string>
+    <string name="monitor_body_degraded">Toca para revisar qué falta.</string>
+    <string name="monitor_reason_checking">Comprobando permisos…</string>
+    <string name="monitor_reason_accessibility">Activa Accesibilidad para que las pausas funcionen.</string>
+    <string name="monitor_reason_usage">Activa Acceso de uso para medir el tiempo.</string>
+    <string name="monitor_reason_overlay">La pausa no se pudo mostrar; revisa Ajustes → Permisos.</string>
+    <string name="monitor_open_settings">Abrir Lock In</string>
+    <string name="monitor_reason_stopped">Android detuvo el servicio de pausas. Toca para reactivarlo.</string>
+    <string name="alert_channel">Avisos de protección</string>
+    <string name="alert_channel_description">Avisa cuando las pausas dejan de funcionar y Lock In no puede arreglarlo solo.</string>
+    <string name="alert_stopped_title">Las pausas no están funcionando</string>
+    <string name="alert_stopped_body">Android cerró Lock In y no volvió a encender su servicio de accesibilidad. Abre Lock In para reactivarlo.</string>
+    <string name="alert_disabled_title">Las pausas están desactivadas</string>
+    <string name="alert_disabled_body">El servicio de accesibilidad de Lock In está apagado en Ajustes. Sin él no hay pausas.</string>
+</resources>

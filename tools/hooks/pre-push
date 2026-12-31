@@ -1,0 +1,41 @@
+#!/bin/sh
+# Bloquea la subida si hay secretos/datos personales o fallan las comprobaciones.
+# Activar: git config core.hooksPath tools/hooks
+root=$(git rev-parse --show-toplevel) || exit 1
+cd "$root" || exit 1
+
+set --
+while read -r _local_ref sha _remote_ref _remote_sha; do
+    case "${sha:-}" in
+        *[!0]*) ;;
+        *) continue ;;
+    esac
+    set -- "$@" "$sha"
+    if ! python3 "$root/tools/privacy/check_privacy.py" "$sha"; then
+        echo "ERROR: falló la comprobación de privacidad; corrígelo y reintenta." >&2
+        exit 1
+    fi
+done
+
+if [ "$#" -eq 0 ]; then
+    echo "Solo se borran ramas: no hay nada que compilar."
+    exit 0
+fi
+
+if [ -n "$(git status --porcelain --untracked-files=normal)" ]; then
+    echo "ERROR: hay cambios sin commit; haz commit o guárdalos antes de subir." >&2
+    exit 1
+fi
+
+head=$(git rev-parse HEAD) || exit 1
+for sha in "$@"; do
+    if [ "$sha" != "$head" ]; then
+        echo "ERROR: el commit $sha que subes no es HEAD ($head); sube la rama actual o cambia a la confirmación que quieres subir." >&2
+        exit 1
+    fi
+done
+
+if ! sh "$root/tools/check.sh"; then
+    echo "ERROR: fallaron las comprobaciones; corrige y reintenta." >&2
+    exit 1
+fi

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="monitor_channel">Lock In status</string>
+    <string name="monitor_channel_description">Local measurement and pause service. No network.</string>
+    <string name="monitor_title_active">Protection active</string>
+    <string name="monitor_title_degraded">Protection degraded</string>
+    <string name="monitor_body_active">Pauses and measurement are active. Your data stays on this phone.</string>
+    <string name="monitor_body_degraded">Tap to review what is missing.</string>
+    <string name="monitor_reason_checking">Checking permissions…</string>
+    <string name="monitor_reason_accessibility">Enable Accessibility so pauses can work.</string>
+    <string name="monitor_reason_usage">Enable Usage access to measure screen time.</string>
+    <string name="monitor_reason_overlay">The pause could not be shown; check Settings → Permissions.</string>
+    <string name="monitor_open_settings">Open Lock In</string>
+    <string name="monitor_reason_stopped">Android stopped the pause service. Tap to turn it back on.</string>
+    <string name="alert_channel">Protection alerts</string>
+    <string name="alert_channel_description">Tells you when pauses stop working and Lock In cannot fix it alone.</string>
+    <string name="alert_stopped_title">Pauses are not working</string>
+    <string name="alert_stopped_body">Android closed Lock In and did not turn its accessibility service back on. Open Lock In to restart it.</string>
+    <string name="alert_disabled_title">Pauses are turned off</string>
+    <string name="alert_disabled_body">Lock In\'s accessibility service is off in Settings. Without it there are no pauses.</string>
+</resources>

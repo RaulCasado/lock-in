@@ -1,0 +1,7 @@
+style:
+  ForbiddenImport:
+    active: true
+    imports:
+      - 'android.*'
+      - 'androidx.*'
+    excludes: []

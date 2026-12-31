@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="a11y_label">Lock In</string>
+    <string name="a11y_description">Lock In detecta la app en primer plano y muestra una pausa antes de abrir o al entrar en Reels, Historias o Shorts. Solo lee IDs, clases y tamaños de vista; nunca texto, mensajes ni contraseñas.</string>
+    <string name="surface_reels">Reels</string>
+    <string name="surface_stories">Historias</string>
+    <string name="surface_shorts">Shorts</string>
+    <string name="pause_title_surface">Vas a entrar en %1$s.</string>
+    <string name="pause_title_expired">Se acabó tu tiempo.</string>
+    <string name="pause_title_budget">Límite de hoy alcanzado.</string>
+    <string name="pause_title_picker">¿Cuánto rato?</string>
+    <string name="pause_remaining">%1$d s</string>
+    <string name="pause_ready">Ya puedes decidir</string>
+    <plurals name="pause_remaining_description">
+        <item quantity="one">Queda %1$d segundo de pausa</item>
+        <item quantity="other">Quedan %1$d segundos de pausa</item>
+    </plurals>
+    <string name="pause_close">Cerrar</string>
+    <string name="pause_enter">Entrar</string>
+    <string name="pause_enter_minutes">Entrar %1$d min</string>
+    <string name="pause_hold">Mantén pulsado para entrar</string>
+    <string name="pause_confirm_more">Seguir un rato</string>
+    <string name="pause_minutes_unit">min</string>
+    <string name="pause_wheel_description">Minutos dentro de la app</string>
+    <plurals name="pause_wheel_state">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <string name="pause_wheel_more">Más tiempo</string>
+    <string name="pause_wheel_less">Menos tiempo</string>
+    <string name="scroll_closed_title">El scroll está cerrado.</string>
+    <string name="scroll_closed_detail">Se abre a las %1$s.</string>
+    <string name="scroll_closed_auto_time">Activa la hora y la zona horaria automáticas del móvil para poder abrirlo.</string>
+    <string name="scroll_one_minute_left">Queda 1 minuto</string>
+    <string name="mode_closed_title" tools:ignore="MissingTranslation">Ahora está cerrado.</string>
+    <string name="mode_closed_until" tools:ignore="MissingTranslation">Se abre a las %1$s</string>
+    <string name="mode_phase_before" tools:ignore="MissingTranslation">Antes de dormir</string>
+    <string name="mode_phase_sleeping" tools:ignore="MissingTranslation">Estás durmiendo</string>
+    <string name="mode_phase_first_hour" tools:ignore="MissingTranslation">Primera hora</string>
+    <string name="mode_phase_focus" tools:ignore="MissingTranslation">Concentración</string>
+    <string name="mode_wake_title" tools:ignore="MissingTranslation">¿Te has despertado?</string>
+    <string name="mode_wake_detail" tools:ignore="MissingTranslation">Han pasado más de 3 horas desde que te acostaste.</string>
+    <string name="mode_wake_yes" tools:ignore="MissingTranslation">Sí, empezar el día</string>
+    <string name="mode_wake_no" tools:ignore="MissingTranslation">No, sigo durmiendo</string>
+</resources>
