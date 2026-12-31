@@ -24,10 +24,12 @@ import androidx.compose.ui.unit.dp
 import com.google.common.truth.Truth.assertThat
 import com.raul.lockin.R
 import com.raul.lockin.core.data.model.LockInConfig
+import com.raul.lockin.core.domain.scroll.ScrollState
 import com.raul.lockin.core.model.config.AppConfig
 import com.raul.lockin.core.model.config.AppSettings
 import com.raul.lockin.core.model.config.BlockMode
 import com.raul.lockin.core.model.config.HomeApps
+import com.raul.lockin.core.model.config.ScrollClosure
 import com.raul.lockin.core.platform.apps.InstalledApp
 import com.raul.lockin.testing.FakeClock
 import com.raul.lockin.testing.FakeConfigRepository
@@ -36,6 +38,8 @@ import com.raul.lockin.testing.FakeLocaleProvider
 import com.raul.lockin.testing.FakeModeStateStore
 import com.raul.lockin.testing.FakePauseSink
 import com.raul.lockin.testing.FakeScrollStateStore
+import java.time.Instant
+import java.time.LocalDate
 import java.util.concurrent.TimeUnit
 import org.junit.Rule
 import org.junit.Test
@@ -78,6 +82,27 @@ class HomeGestureTest {
         viewModel.setQuery("zzz")
         compose.waitForIdle()
         compose.onNodeWithText(hint).assertDoesNotExist()
+        compose.onNodeWithText(empty).assertIsDisplayed()
+    }
+
+    @Test
+    fun `con el scroll cerrado el buscador dice la hora y no que no hay ninguna app`() {
+        val viewModel = showHome(
+            installed = listOf(InstalledApp("com.reddit.frontpage", "Reddit")),
+            openAllApps = true,
+            scroll = ScrollClosure(enabled = true),
+            scrollState = ScrollState(LocalDate.of(2026, 11, 14), closedUntil = Instant.parse("2026-11-14T12:22:00Z")),
+        )
+        val empty = compose.activity.getString(R.string.settings_apps_no_results)
+
+        viewModel.setQuery("reddit")
+        compose.waitForIdle()
+        compose.onNodeWithText("13:22", substring = true).assertIsDisplayed()
+        compose.onNodeWithText(empty).assertDoesNotExist()
+
+        viewModel.setQuery("zzz")
+        compose.waitForIdle()
+        compose.onNodeWithText("13:22", substring = true).assertDoesNotExist()
         compose.onNodeWithText(empty).assertIsDisplayed()
     }
 
@@ -513,6 +538,8 @@ class HomeGestureTest {
         swipeLeft: String? = null,
         swipeRight: String? = null,
         appConfigs: List<AppConfig> = emptyList(),
+        scroll: ScrollClosure = ScrollClosure(),
+        scrollState: ScrollState = ScrollState(),
     ): HomeViewModel {
         val viewModel = HomeViewModel(
             configRepository = FakeConfigRepository(
@@ -521,12 +548,13 @@ class HomeGestureTest {
                         homePackages = homePackages.orEmpty(),
                         swipeLeft = swipeLeft,
                         swipeRight = swipeRight,
+                        scroll = scroll,
                     ),
                     appConfigs = appConfigs,
                 ),
             ),
             installedAppsSource = FakeInstalledAppsSource(apps = installed, allApps = installed),
-            scrollStateStore = FakeScrollStateStore(),
+            scrollStateStore = FakeScrollStateStore(scrollState),
             pauseSink = FakePauseSink(),
             clock = FakeClock(),
             localeProvider = FakeLocaleProvider(),

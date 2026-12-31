@@ -86,7 +86,7 @@ Debug APK: `app/build/outputs/apk/debug/app-debug.apk`. To sign a release build 
 
 Swiping left or right can open an app of your choice or the camera. Both do nothing until you set them in Settings → "Home apps"; apps with a pause are not offered, so a gesture is never a way around it.
 
-**All apps.** Search and launch apps with the keyboard ready. A single exact match opens after 3 characters unless it has an active pause; whole-app scroll apps only match their full name outside a closure.
+**All apps.** Search and launch apps with the keyboard ready. A single exact match opens after 3 characters unless it has an active pause; whole-app scroll apps only match their full name outside a closure, and during one the search says what time it ends.
 
 **Pause.** Full-screen wait with app name, message and countdown; "Close" always works and media audio is muted. After it: "Enter" or "Press and hold to enter", then the 1–10 minute picker. Budget blocks say "Today's limit reached." and scroll blocks say "Scrolling is closed.", with no continue action.
 

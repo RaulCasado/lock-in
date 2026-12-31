@@ -22,6 +22,7 @@ import com.raul.lockin.core.platform.locale.LocaleProvider
 import com.raul.lockin.ui.common.matchesAppQuery
 import com.raul.lockin.ui.common.normalizeForSearch
 import dagger.hilt.android.lifecycle.HiltViewModel
+import java.time.Instant
 import java.time.format.DateTimeFormatter
 import javax.inject.Inject
 import kotlinx.coroutines.Job
@@ -41,6 +42,7 @@ data class HomeUiState(
     val swipeLeft: String? = null,
     val swipeRight: String? = null,
     val scrollHint: Boolean = false,
+    val scrollClosedUntil: String? = null,
 )
 
 @HiltViewModel
@@ -58,6 +60,7 @@ class HomeViewModel @Inject constructor(
     private var installed: List<InstalledApp> = emptyList()
     private var homePackages: List<String> = emptyList()
     private var closed = false
+    private var scrollClosedUntil: Instant? = null
     private var modeActive = false
     private var leisureToday: Set<String> = emptySet()
     private var searchJob: Job? = null
@@ -122,10 +125,11 @@ class HomeViewModel @Inject constructor(
 
     private suspend fun markClosed(settings: AppSettings) {
         val now = clock.now()
-        val scrollClosed = scrollStateStore.read().status(now, clock, settings.scroll) !is ScrollStatus.Open
+        val scrollStatus = scrollStateStore.read().status(now, clock, settings.scroll)
         modeActive = modeStateStore.readMode().active(now) != null
         leisureToday = settings.leisurePackagesOn(clock.today())
-        closed = scrollClosed || modeActive
+        closed = scrollStatus !is ScrollStatus.Open || modeActive
+        scrollClosedUntil = (scrollStatus as? ScrollStatus.Closed)?.until?.takeUnless { modeActive }
     }
 
     private fun publish() {
@@ -139,6 +143,8 @@ class HomeViewModel @Inject constructor(
                 .mapNotNull { name -> installed.firstOrNull { it.packageName == name } }.take(HomeApps.MAX_APPS),
             results = if (mutableState.value.allApps) installed.filter { showsInAllApps(it, mutableState.value.query) } else emptyList(),
             scrollHint = mutableState.value.allApps && scrollHint(mutableState.value.query),
+            scrollClosedUntil = scrollClosedUntil?.takeIf { mutableState.value.allApps && searchesScrollApp(mutableState.value.query) }
+                ?.atZone(clock.zoneId())?.format(DateTimeFormatter.ofPattern("HH:mm", locale)),
         )
     }
 
@@ -155,6 +161,15 @@ class HomeViewModel @Inject constructor(
             closedWhole(it) &&
                 matchesAppQuery(it.label, query) &&
                 normalizeForSearch(it.label) != normalized
+        }
+    }
+
+    private fun searchesScrollApp(query: String): Boolean {
+        val normalized = normalizeForSearch(query.trim())
+        return installed.any {
+            closedWhole(it) &&
+                matchesAppQuery(it.label, query) &&
+                (normalized.length >= 3 || normalizeForSearch(it.label) == normalized)
         }
     }
 }

@@ -138,6 +138,7 @@
     <string name="settings_app_budget_unit">min</string>
     <string name="settings_app_surfaces">Blocked parts</string>
     <string name="settings_leisure_budget">Leisure limit</string>
+    <string name="home_scroll_closed">Scrolling is closed until %1$s</string>
     <string name="settings_leisure_budget_off">No limit</string>
     <string name="settings_leisure_budget_hours">%1$d h</string>
     <string name="settings_minutes">%1$d min</string>

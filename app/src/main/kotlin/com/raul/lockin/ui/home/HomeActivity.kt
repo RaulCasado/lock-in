@@ -133,9 +133,11 @@ internal fun HomeContent(state: HomeUiState, viewModel: HomeViewModel) {
             )
             HorizontalDivider(color = ink.outline)
             Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(scroll).padding(top = 8.dp, bottom = 24.dp)) {
-                if (state.scrollHint) {
+                val notice = state.scrollClosedUntil?.let { stringResource(R.string.home_scroll_closed, it) }
+                    ?: if (state.scrollHint) stringResource(R.string.home_scroll_hint) else null
+                if (notice != null) {
                     HomeText(
-                        stringResource(R.string.home_scroll_hint),
+                        notice,
                         Modifier.padding(bottom = 8.dp),
                         style = type.bodyMedium,
                         color = ink.onSurfaceVariant,

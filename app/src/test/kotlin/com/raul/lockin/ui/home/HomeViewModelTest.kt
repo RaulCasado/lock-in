@@ -1,6 +1,7 @@
 package com.raul.lockin.ui.home
 
 import com.google.common.truth.Truth.assertThat
+import com.google.common.truth.Truth.assertWithMessage
 import com.raul.lockin.core.data.model.LockInConfig
 import com.raul.lockin.core.domain.scroll.ScrollState
 import com.raul.lockin.core.model.config.AppConfig
@@ -523,6 +524,54 @@ class HomeViewModelTest {
         missing.viewModel.setQuery("tik")
         advanceUntilIdle()
         assertThat(missing.viewModel.state.value.scrollHint).isFalse()
+    }
+
+    @Test
+    fun `con el scroll cerrado buscar una app de scroll dice a que hora se abre`() = runTest(dispatcher) {
+        val harness = harness(
+            listOf(
+                InstalledApp("com.zhiliaoapp.musically", "TikTok"),
+                InstalledApp("com.twitter.android", "X"),
+                InstalledApp("com.example", "Teléfono"),
+            ),
+            emptyList(),
+        )
+        harness.scroll.state = closedScroll()
+        advanceUntilIdle()
+        harness.viewModel.openAllApps()
+        val expected = mapOf(
+            "" to null,
+            "ti" to null,
+            "tik" to "13:00",
+            " TikTok " to "13:00",
+            "x" to "13:00",
+            "tele" to null,
+            "zzz" to null,
+        )
+
+        expected.forEach { (query, until) ->
+            harness.viewModel.setQuery(query)
+            advanceUntilIdle()
+            assertWithMessage(query).that(harness.viewModel.state.value.scrollClosedUntil).isEqualTo(until)
+        }
+    }
+
+    @Test
+    fun `el aviso de scroll cerrado se va cuando se abre`() = runTest(dispatcher) {
+        val harness = harness(listOf(InstalledApp("com.zhiliaoapp.musically", "TikTok")), emptyList())
+        harness.scroll.state = closedScroll()
+        advanceUntilIdle()
+        harness.viewModel.openAllApps()
+        harness.viewModel.setQuery("tiktok")
+        advanceUntilIdle()
+        assertThat(harness.viewModel.state.value.scrollClosedUntil).isEqualTo("13:00")
+
+        harness.clock.set(Instant.parse("2026-11-14T12:00:00Z"))
+        harness.viewModel.refresh()
+        advanceUntilIdle()
+
+        assertThat(harness.viewModel.state.value.scrollClosedUntil).isNull()
+        assertThat(harness.viewModel.state.value.results.map { it.label }).containsExactly("TikTok")
     }
 
     private fun TestScope.advance(millis: Long) {

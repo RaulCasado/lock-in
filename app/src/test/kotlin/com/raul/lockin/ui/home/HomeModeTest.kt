@@ -38,7 +38,7 @@ class HomeModeTest {
     fun `con un modo en marcha todas las apps se comporta como con el scroll cerrado`() = runTest(dispatcher) {
         val clock = FakeClock(zone = ZoneId.of("Europe/Madrid")).also { it.set(LocalDateTime.of(2026, 11, 14, 9, 0)) }
         val modes = FakeModeStateStore(ModeState().startFocus(clock.now(), 50))
-        val config = FakeConfigRepository(LockInConfig(settings = AppSettings(scroll = ScrollClosure(enabled = false))))
+        val config = FakeConfigRepository(LockInConfig(settings = AppSettings(scroll = ScrollClosure(enabled = true))))
         val viewModel = HomeViewModel(
             configRepository = config,
             installedAppsSource = FakeInstalledAppsSource(
@@ -48,7 +48,7 @@ class HomeModeTest {
                     InstalledApp("com.example", "Ejemplo"),
                 ),
             ),
-            scrollStateStore = FakeScrollStateStore(ScrollState()),
+            scrollStateStore = FakeScrollStateStore(ScrollState(closedUntil = clock.now().plusSeconds(600))),
             pauseSink = FakePauseSink(),
             clock = clock,
             localeProvider = FakeLocaleProvider(Locale.forLanguageTag("es-ES")),
@@ -60,6 +60,7 @@ class HomeModeTest {
         advanceUntilIdle()
 
         assertThat(viewModel.state.value.results.map { it.label }).doesNotContain("TikTok")
+        assertThat(viewModel.state.value.scrollClosedUntil).isNull()
 
         viewModel.setQuery("ejemplo")
         advanceUntilIdle()
