@@ -77,6 +77,7 @@ class LockInApplication :
         val receiver = object : BroadcastReceiver() {
             override fun onReceive(context: Context, intent: Intent) {
                 if (ImportTriggers.shouldEnqueue(intent.action)) {
+                    AppLocaleStore.rememberCurrent(context)
                     quietSync.sync()
                     importScheduler.enqueueNow()
                 }

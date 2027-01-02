@@ -28,6 +28,19 @@ class AppLocaleStoreTest {
     }
 
     @Test
+    fun `el idioma elegido en Android gana y sobrevive al borrado del sistema`() {
+        AppLocaleStore.choose(context, "en")
+        manager.applicationLocales = LocaleList.forLanguageTags("es")
+
+        AppLocaleStore.restore(context)
+
+        assertThat(manager.applicationLocales.toLanguageTags()).isEqualTo("es")
+        manager.applicationLocales = LocaleList.getEmptyLocaleList()
+        AppLocaleStore.restore(context)
+        assertThat(manager.applicationLocales.toLanguageTags()).isEqualTo("es")
+    }
+
+    @Test
     fun `sin idioma elegido no toca el del sistema`() {
         manager.applicationLocales = LocaleList.getEmptyLocaleList()
 
