@@ -1,5 +1,7 @@
 package com.raul.lockin.ui.settings
 
+import android.app.LocaleManager
+import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -12,10 +14,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -30,6 +35,7 @@ import com.raul.lockin.core.model.config.Preset
 import com.raul.lockin.core.model.config.ScrollClosure
 import com.raul.lockin.core.model.config.Strictness
 import com.raul.lockin.core.model.config.ThemeMode
+import com.raul.lockin.core.platform.locale.AppLocaleStore
 import com.raul.lockin.ui.common.ChoiceChips
 import com.raul.lockin.ui.common.ToggleRow
 import java.time.LocalTime
@@ -125,6 +131,43 @@ internal fun ThemeSheetContent(selected: ThemeMode, onSelect: (ThemeMode) -> Uni
                 selected = selected == mode,
                 onClick = {
                     onSelect(mode)
+                    close()
+                },
+                modifier = Modifier.padding(top = 4.dp),
+            )
+        }
+    }
+}
+
+internal enum class AppLanguage(val tag: String, @param:StringRes val labelRes: Int) {
+    SYSTEM("", R.string.settings_language_system),
+    SPANISH("es", R.string.settings_language_es),
+    ENGLISH("en", R.string.settings_language_en),
+}
+
+@Composable
+internal fun localeManager(): LocaleManager = LocalContext.current.getSystemService(LocaleManager::class.java)
+
+internal fun LocaleManager.appLanguage(): AppLanguage =
+    AppLanguage.entries.firstOrNull { it.tag == applicationLocales[0]?.language } ?: AppLanguage.SYSTEM
+
+@Composable
+internal fun LanguageSheet(onDismiss: () -> Unit) {
+    val manager = localeManager()
+    val context = LocalContext.current
+    var picked by remember { mutableStateOf<AppLanguage?>(null) }
+    // A new language recreates the screen, so apply it once the sheet is closed or it would come back open.
+    val dismiss: () -> Unit = {
+        onDismiss()
+        picked?.let { AppLocaleStore.choose(context, it.tag) }
+    }
+    SettingsSheet(title = stringResource(R.string.settings_language_title), onDismiss = dismiss) { close ->
+        AppLanguage.entries.forEach { language ->
+            SettingsRadioRow(
+                label = stringResource(language.labelRes),
+                selected = manager.appLanguage() == language,
+                onClick = {
+                    picked = language
                     close()
                 },
                 modifier = Modifier.padding(top = 4.dp),

@@ -7,6 +7,7 @@ import android.content.Intent
 import androidx.core.content.ContextCompat
 import androidx.hilt.work.HiltWorkerFactory
 import androidx.work.Configuration
+import com.raul.lockin.core.platform.locale.AppLocaleStore
 import com.raul.lockin.core.platform.log.reportFailure
 import com.raul.lockin.monitor.MonitorScheduler
 import com.raul.lockin.monitor.MonitorService
@@ -46,6 +47,7 @@ class LockInApplication :
 
     override fun onCreate() {
         super.onCreate()
+        AppLocaleStore.restore(this)
         importScheduler.schedulePeriodic()
         importScheduler.enqueueNow()
         monitorScheduler.schedulePeriodic()

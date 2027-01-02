@@ -87,7 +87,7 @@ fun SettingsScreen(modifier: Modifier = Modifier, viewModel: SettingsViewModel =
                 SettingsSection.PERMISSIONS -> PermissionsSettingsScreen(onBack = { section = null })
 
                 SettingsSection.LEISURE, SettingsSection.SCROLL, SettingsSection.HOURS, SettingsSection.INTENSITY,
-                SettingsSection.REMINDERS, SettingsSection.THEME,
+                SettingsSection.REMINDERS, SettingsSection.THEME, SettingsSection.LANGUAGE,
                 -> Unit
             }
         }
@@ -98,6 +98,7 @@ fun SettingsScreen(modifier: Modifier = Modifier, viewModel: SettingsViewModel =
             SettingsSection.INTENSITY -> IntensitySheet(onDismiss = { section = null })
             SettingsSection.REMINDERS -> RemindersSheet(onDismiss = { section = null })
             SettingsSection.THEME -> ThemeSheet(onDismiss = { section = null })
+            SettingsSection.LANGUAGE -> LanguageSheet(onDismiss = { section = null })
             else -> Unit
         }
     }
@@ -151,6 +152,7 @@ internal fun SettingsHomeContent(
         SettingsSection.INTENSITY to pendingLabel(presetLabel(state.preset), state.pending, state.presetPending),
         SettingsSection.REMINDERS to reminderLabel(state.settings),
         SettingsSection.THEME to themeLabel(state.themeMode),
+        SettingsSection.LANGUAGE to stringResource(localeManager().appLanguage().labelRes),
         SettingsSection.DATA to (
             state.lastImportLabel?.let { stringResource(R.string.settings_data_last, it) }
                 ?: stringResource(R.string.settings_data_never)

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <string name="a11y_label">Lock In</string>
     <string name="a11y_description">Lock In detecta la app en primer plano y muestra una pausa antes de abrir o al entrar en Reels, Historias o Shorts. Solo lee IDs, clases y tamaños de vista; nunca texto, mensajes ni contraseñas.</string>
     <string name="surface_reels">Reels</string>
@@ -32,14 +32,14 @@
     <string name="scroll_closed_detail">Se abre a las %1$s.</string>
     <string name="scroll_closed_auto_time">Activa la hora y la zona horaria automáticas del móvil para poder abrirlo.</string>
     <string name="scroll_one_minute_left">Queda 1 minuto</string>
-    <string name="mode_closed_title" tools:ignore="MissingTranslation">Ahora está cerrado.</string>
-    <string name="mode_closed_until" tools:ignore="MissingTranslation">Se abre a las %1$s</string>
-    <string name="mode_phase_before" tools:ignore="MissingTranslation">Antes de dormir</string>
-    <string name="mode_phase_sleeping" tools:ignore="MissingTranslation">Estás durmiendo</string>
-    <string name="mode_phase_first_hour" tools:ignore="MissingTranslation">Primera hora</string>
-    <string name="mode_phase_focus" tools:ignore="MissingTranslation">Concentración</string>
-    <string name="mode_wake_title" tools:ignore="MissingTranslation">¿Te has despertado?</string>
-    <string name="mode_wake_detail" tools:ignore="MissingTranslation">Han pasado más de 3 horas desde que te acostaste.</string>
-    <string name="mode_wake_yes" tools:ignore="MissingTranslation">Sí, empezar el día</string>
-    <string name="mode_wake_no" tools:ignore="MissingTranslation">No, sigo durmiendo</string>
+    <string name="mode_closed_title">Ahora está cerrado.</string>
+    <string name="mode_closed_until">Se abre a las %1$s</string>
+    <string name="mode_phase_before">Antes de dormir</string>
+    <string name="mode_phase_sleeping">Estás durmiendo</string>
+    <string name="mode_phase_first_hour">Primera hora</string>
+    <string name="mode_phase_focus">Concentración</string>
+    <string name="mode_wake_title">¿Te has despertado?</string>
+    <string name="mode_wake_detail">Han pasado más de 3 horas desde que te acostaste.</string>
+    <string name="mode_wake_yes">Sí, empezar el día</string>
+    <string name="mode_wake_no">No, sigo durmiendo</string>
 </resources>

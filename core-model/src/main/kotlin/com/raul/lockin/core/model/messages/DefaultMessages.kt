@@ -73,12 +73,28 @@ object DefaultMessages {
         "compassionate_2" to "Puedes parar sin castigarte. El siguiente minuto también cuenta.",
     )
 
+    private val english: Map<String, String> = mapOf(
+        "onesec_default" to "Breathe. Then decide.",
+        "direct_1" to "What are you opening this for?",
+        "direct_2" to "Weren't you going to do something else?",
+        "direct_3" to "Did you decide this, or did your thumb?",
+        "hard_1" to "Here again. What are you avoiding?",
+        "hard_2" to "You said five minutes. You always say five minutes.",
+        "hard_3" to "Nobody called you. You came on your own.",
+        "hard_4" to "Tomorrow you won't remember anything you see now.",
+        "hard_5" to "You complain you have no time. This is where it goes.",
+        "compassionate_1" to "If you need rest, really rest.",
+        "compassionate_2" to "You can leave it here. It's okay.",
+    )
+
+    fun shown(text: String, language: String): String =
+        if (language == "en") all.firstOrNull { it.text == text }?.let { english[it.id] } ?: text else text
+
     fun byId(id: String): Message? = all.firstOrNull { it.id == id }
 
     fun withCatalogue(stored: List<Message>): List<Message> = stored.map { message ->
         val current = byId(message.id)
-        val legacy = legacyTexts[message.id]
-        if (current != null && legacy != null && message.text == legacy) {
+        if (current != null && (message.text == legacyTexts[message.id] || message.text == english[message.id])) {
             message.copy(text = current.text)
         } else {
             message

@@ -32,4 +32,14 @@
     <string name="scroll_closed_detail">It opens at %1$s.</string>
     <string name="scroll_closed_auto_time">Turn on automatic time and time zone on your phone to open it.</string>
     <string name="scroll_one_minute_left">1 minute left</string>
+    <string name="mode_closed_title">It\'s closed right now.</string>
+    <string name="mode_closed_until">Opens at %1$s</string>
+    <string name="mode_phase_before">Before sleep</string>
+    <string name="mode_phase_sleeping">You\'re asleep</string>
+    <string name="mode_phase_first_hour">First hour</string>
+    <string name="mode_phase_focus">Focus</string>
+    <string name="mode_wake_title">Are you awake?</string>
+    <string name="mode_wake_detail">It\'s been more than 3 hours since you went to bed.</string>
+    <string name="mode_wake_yes">Yes, start the day</string>
+    <string name="mode_wake_no">No, still sleeping</string>
 </resources>

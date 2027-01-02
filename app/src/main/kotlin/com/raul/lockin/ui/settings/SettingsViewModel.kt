@@ -55,6 +55,7 @@ internal enum class SettingsSection(@param:StringRes val titleRes: Int, val full
     INTENSITY(R.string.settings_preset, false),
     REMINDERS(R.string.settings_reminders_title, false),
     THEME(R.string.settings_theme_title, false),
+    LANGUAGE(R.string.settings_language_title, false),
     DATA(R.string.settings_data_title, true),
     PERMISSIONS(R.string.settings_permissions_title, true),
 }
@@ -102,6 +103,7 @@ class SettingsViewModel @Inject constructor(
 ) : ViewModel() {
 
     private val setup = MutableStateFlow<SetupSnapshot?>(null)
+    private val locale = MutableStateFlow(localeProvider.current())
     private val deleting = MutableStateFlow(false)
     private val mutableEvents = MutableSharedFlow<SettingsEvent>(extraBufferCapacity = 4)
     val events: SharedFlow<SettingsEvent> = mutableEvents.asSharedFlow()
@@ -109,18 +111,17 @@ class SettingsViewModel @Inject constructor(
     private val baseState = combine(
         configRepository.wanted,
         setup,
-        importStateStore.lastImport,
+        importStateStore.lastImport.combine(locale) { at, locale ->
+            at?.atZone(clock.zoneId())?.format(DateTimeFormatter.ofPattern("d MMM HH:mm", locale))
+        },
         configRepository.corruption,
         deleting,
     ) { wanted, snapshot, lastImport, corruption, isDeleting ->
         val (active, config, startsAt) = wanted
-        val locale = localeProvider.current()
         SettingsUiState(
             themeMode = config.settings.themeMode,
             setup = snapshot,
-            lastImportLabel = lastImport?.atZone(clock.zoneId())?.format(
-                DateTimeFormatter.ofPattern("d MMM HH:mm", locale),
-            ),
+            lastImportLabel = lastImport,
             corruption = corruption,
             exportFileName = "lockin-export-${clock.today()}",
             deleting = isDeleting,
@@ -158,6 +159,7 @@ class SettingsViewModel @Inject constructor(
     }
 
     fun refresh() {
+        locale.value = localeProvider.current()
         viewModelScope.launch { setup.value = withContext(ioDispatcher) { setupChecker.check() } }
     }
 

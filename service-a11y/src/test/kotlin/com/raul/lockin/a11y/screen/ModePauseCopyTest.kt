@@ -59,6 +59,13 @@ class ModePauseCopyTest {
             .isEqualTo("Han pasado más de 3 horas desde que te acostaste.")
     }
 
+    @Test
+    @Config(qualifiers = "en")
+    fun `en ingles la frase de fabrica sale en ingles`() {
+        val request = request(PauseReason.APP_OPEN, null, null).copy(message = "¿Para qué abres esto?")
+        assertThat(pauseHeadline(context.resources, request)).isEqualTo("What are you opening this for?")
+    }
+
     private fun request(reason: PauseReason, phase: ModePhase?, until: Instant?) = OverlayRequest(
         packageName = "com.example",
         appLabel = "App",

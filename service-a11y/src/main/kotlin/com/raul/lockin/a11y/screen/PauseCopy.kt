@@ -5,6 +5,7 @@ import com.raul.lockin.a11y.R
 import com.raul.lockin.a11y.overlay.OverlayKind
 import com.raul.lockin.a11y.overlay.OverlayRequest
 import com.raul.lockin.core.domain.mode.ModePhase
+import com.raul.lockin.core.model.messages.DefaultMessages
 import com.raul.lockin.core.model.pause.PauseReason
 import com.raul.lockin.core.model.rules.SurfaceType
 import java.time.format.DateTimeFormatter
@@ -17,7 +18,7 @@ internal fun pauseHeadline(resources: Resources, request: OverlayRequest): Strin
     OverlayKind.PAUSE -> when (request.reason) {
         PauseReason.SCROLL -> resources.getString(R.string.scroll_closed_title)
         PauseReason.MODE -> resources.getString(R.string.mode_closed_title)
-        else -> request.message
+        else -> DefaultMessages.shown(request.message, resources.configuration.locales[0].language)
     }
 }
 

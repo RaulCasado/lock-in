@@ -28,6 +28,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -73,7 +74,9 @@ internal fun MessagesSettingsScreen(onBack: () -> Unit, viewModel: MessagesViewM
 internal fun MessagesSettingsContent(state: MessagesUiState, onBack: () -> Unit, callbacks: MessageCallbacks) {
     var dialogId by rememberSaveable { mutableStateOf<String?>(null) }
     var dialogText by rememberSaveable { mutableStateOf("") }
-    val visible = state.messages.filter { it.tone == state.tone }
+    val language = LocalConfiguration.current.locales[0].language
+    val messages = state.messages.map { it.copy(text = DefaultMessages.shown(it.text, language)) }
+    val visible = messages.filter { it.tone == state.tone }
     Column(Modifier.fillMaxSize()) {
         SettingsDetailHeader(stringResource(R.string.settings_messages_title), onBack, Modifier.padding(horizontal = 16.dp))
         LazyColumn(
@@ -110,7 +113,7 @@ internal fun MessagesSettingsContent(state: MessagesUiState, onBack: () -> Unit,
     }
 
     val editing = dialogId?.takeIf { it != NEW_MESSAGE_ID }?.let { id ->
-        state.messages.firstOrNull { it.id == id }
+        messages.firstOrNull { it.id == id }
     }
     if (dialogId != null && (dialogId == NEW_MESSAGE_ID || editing != null)) {
         MessageEditDialog(
@@ -162,7 +165,8 @@ private fun MessageEditDialog(
     onDismiss: () -> Unit,
     onSave: () -> Unit,
 ) {
-    val original = message?.let { DefaultMessages.byId(it.id)?.text }
+    val language = LocalConfiguration.current.locales[0].language
+    val original = message?.let { DefaultMessages.byId(it.id) }?.let { DefaultMessages.shown(it.text, language) }
     val isCustom = message != null && !message.isDefault
     val canRestore = message != null && message.isDefault && original != null && text != original
     val title = stringResource(if (message == null) R.string.settings_message_add else R.string.settings_message_edit)

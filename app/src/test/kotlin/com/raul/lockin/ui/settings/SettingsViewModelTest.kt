@@ -43,6 +43,7 @@ class SettingsViewModelTest {
     val mainDispatcherRule = MainDispatcherRule(dispatcher)
 
     private val zone = ZoneId.of("Europe/Madrid")
+    private val locale = FakeLocaleProvider()
 
     @Test
     fun `refresh exposes the real permission state`() = runTest(dispatcher) {
@@ -55,6 +56,9 @@ class SettingsViewModelTest {
             while (state.setup == null) state = awaitItem()
             assertThat(state.setup!!.usageAccess).isEqualTo(UsageAccessStatus.GRANTED)
             assertThat(state.lastImportLabel).isEqualTo("14 nov 09:05")
+            locale.set(Locale.ENGLISH)
+            harness.viewModel.refresh()
+            assertThat(awaitItem().lastImportLabel).isEqualTo("14 Nov 09:05")
             cancelAndIgnoreRemainingEvents()
         }
     }
@@ -345,7 +349,7 @@ class SettingsViewModelTest {
             fileExporter = files,
             maintenanceRepository = maintenance,
             clock = clock,
-            localeProvider = FakeLocaleProvider(Locale.forLanguageTag("es-ES")),
+            localeProvider = locale,
             reminderScheduler = FakeReminderScheduler(),
             ioDispatcher = dispatcher,
         )

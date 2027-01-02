@@ -106,4 +106,15 @@ class MessageTest {
             MessageTone.COMPASSIONATE,
         ).inOrder()
     }
+
+    @Test
+    fun `every default has english text that saves back as default and user text never changes`() {
+        val english = DefaultMessages.all.map { it.copy(text = DefaultMessages.shown(it.text, "en")) }
+
+        assertThat(english.map { it.text }.toSet()).hasSize(DefaultMessages.all.size)
+        assertThat(english.map { it.text }.intersect(DefaultMessages.all.map { it.text }.toSet())).isEmpty()
+        assertThat(DefaultMessages.withCatalogue(english)).isEqualTo(DefaultMessages.all)
+        assertThat(DefaultMessages.shown("Mi frase propia", "en")).isEqualTo("Mi frase propia")
+        assertThat(DefaultMessages.shown("¿Para qué abres esto?", "es")).isEqualTo("¿Para qué abres esto?")
+    }
 }
