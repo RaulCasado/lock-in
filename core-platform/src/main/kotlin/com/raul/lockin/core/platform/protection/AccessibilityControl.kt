@@ -39,10 +39,7 @@ interface AccessibilityProbe {
 interface AccessibilityRestarter {
     fun canRestart(): Boolean
 
-    /**
-     * Android only rebinds a crashed accessibility service after toggling it off and on
-     * in the settings; a service the user disabled is never turned back on.
-     */
+    /** Android rebinds a crashed service only after toggling it off and on; one the user disabled is never turned back on. */
     suspend fun restart(): Boolean
 
     fun finishPendingRepair(): Boolean = false

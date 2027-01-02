@@ -48,6 +48,14 @@ tasks.named<PitestTask>("pitest") {
     }
 }
 
+tasks.named("test") {
+    inputs.files(
+        rootProject.fileTree(rootDir) {
+            include("*/src/main/kotlin/**", "*/src/test/kotlin/**", "*/src/androidTest/kotlin/**", "*/src/main/res/layout/**", "detekt.yml")
+        },
+    ).withPathSensitivity(PathSensitivity.RELATIVE)
+}
+
 dependencies {
     implementation(project(":core-model"))
     testImplementation(libs.junit4)
