@@ -85,7 +85,7 @@ contra `emulator-5554`:
 adb -s emulator-5554 install -r app/build/outputs/apk/debug/app-debug.apk
 adb -s emulator-5554 install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
 adb -s emulator-5554 shell am instrument -w -r \
-  com.raul.lockin.test/androidx.test.runner.AndroidJUnitRunner
+  com.raul.lockin.test/com.raul.lockin.SpanishAndroidJUnitRunner
 ```
 
 En CI con un único dispositivo:
